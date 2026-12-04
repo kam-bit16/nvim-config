@@ -14,3 +14,6 @@ vim.opt.softtabstop = 4
 -- If `wayland` display protocol, make sure `wl-clipboard` is installed
 vim.opt.clipboard = "unnamedplus"
 
+-- Detect language and enable syntax highlighting
+vim.cmd("filetype plugin indent on")
+vim.cmd("syntax enable")
