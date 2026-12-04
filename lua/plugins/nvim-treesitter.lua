@@ -1,0 +1,30 @@
+return {
+    "nvim-treesitter/nvim-treesitter",
+    -- Must use backwards compatible branch when using Neovim from apt on Debian
+    branch = "master",
+    lazy = false,
+    build = ":TSUpdate",
+    main = "nvim-treesitter.configs",
+    opts = {
+        ensure_installed = {
+            "bash",
+            "c",
+            "css",
+            "cpp",
+            "fortran",
+            "html",
+            "javascript",
+            "json",
+            "lua",
+            "markdown",
+            "matlab",
+            "python",
+            "rust",
+            "scss",
+            "vim",
+            "yaml",
+        },
+        auto_install = false,
+        highlight = { enable = true },
+    },
+}
