@@ -11,3 +11,6 @@ require("config.autocmds")
 -- Bootstrap lazy.nvim and load plugins
 require("config.lazy")
 require("config.runtime")
+
+require("lsp.pyrefly")
+require("lsp.keymaps")
