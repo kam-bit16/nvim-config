@@ -26,7 +26,7 @@ return {
                 }),
             })
 
-            ls.add_snippet("tex", {
+            ls.add_snippets("tex", {
                 ls.snippet({
                     trig = "\\beg ",
                     snippetType = "autosnippet",
