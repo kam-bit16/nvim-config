@@ -7,3 +7,7 @@ vim.g.python_indent = { open_paren = "shiftwidth()" }
 require("config.options")
 require("config.keymaps")
 require("config.autocmds")
+
+-- Bootstrap lazy.nvim and load plugins
+require("config.lazy")
+require("config.runtime")
