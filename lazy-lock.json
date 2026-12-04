@@ -1,4 +1,5 @@
 {
   "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
-  "nvim-tree.lua": { "branch": "master", "commit": "63b7330372413763319678e97cd8fba525d64994" }
+  "nvim-tree.lua": { "branch": "master", "commit": "63b7330372413763319678e97cd8fba525d64994" },
+  "tokyonight.nvim": { "branch": "main", "commit": "d8e9ca64c0b8e574051f14bf1486ecd12b81de89" }
 }
