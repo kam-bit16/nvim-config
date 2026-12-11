@@ -15,6 +15,10 @@ return {
             return original(err, response, ctx)
         end
 
+        vim.keymap.set("n", "<leader>qp", "<cmd>QuartoPreview<CR>")
+        vim.keymap.set("n", "<leader>qcp", "<cmd>QuartoClosePreview<CR>")
+        vim.keymap.set("n", "<leader>qr", "<cmd>!quarto render %<CR>")
+
         -- Tell it where to find .venv dir for Python env
         vim.api.nvim_create_autocmd("FileType", {
             pattern = "quarto",
