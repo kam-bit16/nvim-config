@@ -2,8 +2,20 @@ return {
 
     "quarto-dev/quarto-nvim",
     dependencies = { "jmbuhr/otter.nvim", "nvim-treesitter/nvim-treesitter" },
-    -- Tell it where to find .venv for Python
     config = function()
+        -- Work around an Otter bug where is crashes when pyrefly returns string
+        local handlers = require("otter.lsp.handlers")
+        local method = vim.lsp.protocol.Methods.completionItem_resolve
+        local original = handlers[method]
+
+        handlers[method] = function(err, response, ctx)
+            if ctx.params and type(ctx.params.data) == "string" then
+                ctx.params.data = nil
+            end
+            return original(err, response, ctx)
+        end
+
+        -- Tell it where to find .venv dir for Python env
         vim.api.nvim_create_autocmd("FileType", {
             pattern = "quarto",
             callback = function(args)
