@@ -10,6 +10,9 @@ vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
 vim.opt.softtabstop = 4
 
+-- Keep cursor centered
+vim.opt.scrolloff = 999
+
 -- Sync to system clipboard (`+` register)
 -- If `wayland` display protocol, make sure `wl-clipboard` is installed
 vim.opt.clipboard = "unnamedplus"
