@@ -10,7 +10,7 @@ return {
 
         opts = {
             keymap = {
-                preset = "enter",
+                preset = "super-tab",
             },
             snippets = {
                 preset = "luasnip",
